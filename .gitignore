@@ -1,0 +1,62 @@
+# 编译输出目录
+Listings/
+Objects/
+DebugConfig/
+RTE/
+*.crf
+*.d
+*.o
+*.axf
+*.elf
+*.hex
+*.bin
+*.htm
+*.lnp
+*.lst
+*.map
+*.sct
+*.dep
+
+# 临时文件
+*.bak
+*.tmp
+*.uvgui.*
+*.uvgui
+*.uvopt
+*.uvoptx
+*.uvguix.*
+*.uvguix
+*.scvd
+*.dbgconf
+*.dbgconf.base@1.0.0
+*.jlink
+*.log
+
+# 用户项目配置（保留工程结构，但忽略个人设置）
+*.uvmpw
+# *.uvprojx
+*.uvproj
+*.uvmpw.bak
+*.uvprojx.bak
+*.uvproj.bak
+*.uvopt
+*.uvopt.bak
+*.uvoptx
+*.uvoptx.bak
+
+# 打包文件
+*.pack
+*.zip
+*.rar
+*.7z
+
+# 调试相关
+*.jlink
+*.launch
+*.scr
+*.ini
+
+# IDE 备份
+*~
+*.swp
+*.swo
