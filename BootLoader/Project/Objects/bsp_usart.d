@@ -1,0 +1,13 @@
+.\objects\bsp_usart.o: ..\Drivers\src\bsp_usart.c
+.\objects\bsp_usart.o: ..\SPL\inc\stm32f10x_rcc.h
+.\objects\bsp_usart.o: ..\CMSIS\DeviceSupport\stm32f10x.h
+.\objects\bsp_usart.o: ..\CMSIS\CoreSupport\core_cm3.h
+.\objects\bsp_usart.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\bsp_usart.o: ..\CMSIS\DeviceSupport\system_stm32f10x.h
+.\objects\bsp_usart.o: ..\User\stm32f10x_conf.h
+.\objects\bsp_usart.o: ..\SPL\inc\stm32f10x_flash.h
+.\objects\bsp_usart.o: ..\CMSIS\DeviceSupport\stm32f10x.h
+.\objects\bsp_usart.o: ..\SPL\inc\stm32f10x_gpio.h
+.\objects\bsp_usart.o: ..\SPL\inc\stm32f10x_rcc.h
+.\objects\bsp_usart.o: ..\SPL\inc\stm32f10x_usart.h
+.\objects\bsp_usart.o: ..\SPL\inc\misc.h
