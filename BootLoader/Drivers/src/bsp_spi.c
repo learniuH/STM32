@@ -23,7 +23,7 @@ static uint8_t spi_r_miso(void)
 }
 
 /** @brief 软件SPI初始化 */
-void soft_spi_init(void)
+static void soft_spi_init(void *spi)
 {
     RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOA, ENABLE);
     /**
@@ -49,18 +49,18 @@ void soft_spi_init(void)
     spi_w_sck(0);
 }
 
-void soft_spi_start(void)
+static void soft_spi_start(void)
 {
     spi_w_ss(0);
 }
 
-void soft_spi_stop(void)
+static void soft_spi_stop(void)
 {
     spi_w_ss(1);
 }
 
 /** @brief 软件实现SPI模式0单字节(高位先行)数据交换时序 */
-uint8_t soft_spi_swap_byte(uint8_t byte)
+static uint8_t soft_spi_swap_byte(uint8_t byte)
 {
     for (int i = 0; i < 8; i++)
     {
@@ -75,3 +75,11 @@ uint8_t soft_spi_swap_byte(uint8_t byte)
     }
     return byte;
 }
+
+spi_st soft_spi = {
+    .spi_periph = NULL,
+    .init = soft_spi_init,
+    .start = soft_spi_start,
+    .stop = soft_spi_stop,
+    .swap_byte = soft_spi_swap_byte,
+};
