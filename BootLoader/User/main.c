@@ -5,17 +5,22 @@
 extern uint8_t usart1_rcved_data;
 extern uint8_t usart1_rcved_flag;
 
-uint8_t buf[] = { 0x00, 0x01, 0x02 };
-uint8_t read[10] = { 0 };
+extern spi_st soft_spi;
+
+uint8_t buf[W25_PAGE_SIZE*2];
+uint8_t buf_read[W25_SECTOR_SIZE];
 
 int main()
 {
 	usart1_init();
-	W25Q64_init();
-	W25Q64_SectorErase(0x000000);
-	W25Q64_PageProgram(0x000000, buf, sizeof(buf));
-	W25Q64_ReadData(0x000000, read, sizeof(read));
-	usart1_send_buf((char *)read, sizeof(read));
+
+	W25Q64_init(&soft_spi);
+	// W25Q64_SectorErase(0x000000);
+	for (int i = 0; i < sizeof(buf); i++)
+		buf[i] = i+1;
+	W25Q64_PageProgram(W25_PAGE_SIZE/2, buf, sizeof(buf));
+	W25Q64_ReadData(0x000000, buf_read, sizeof(buf_read));
+	usart1_send_buf((char *)buf_read, sizeof(buf_read));
 	while (1) 
 	{
 		if (usart1_rcved_flag)

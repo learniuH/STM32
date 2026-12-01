@@ -1,4 +1,5 @@
 .\objects\bsp_spi.o: ..\Drivers\src\bsp_spi.c
+.\objects\bsp_spi.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
 .\objects\bsp_spi.o: ..\SPL\inc\stm32f10x_rcc.h
 .\objects\bsp_spi.o: ..\CMSIS\DeviceSupport\stm32f10x.h
 .\objects\bsp_spi.o: ..\CMSIS\CoreSupport\core_cm3.h

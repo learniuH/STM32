@@ -1,5 +1,5 @@
+#include <stddef.h>
 #include "stm32f10x.h"
-#include "bsp_spi.h"
 #include "W25Q64.h"
 #include "W25Q64_Ins.h"
 

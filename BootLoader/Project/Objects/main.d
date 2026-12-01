@@ -12,3 +12,4 @@
 .\objects\main.o: ..\SPL\inc\misc.h
 .\objects\main.o: ..\Drivers\inc\bsp_usart.h
 .\objects\main.o: ..\Drivers\inc\W25Q64.h
+.\objects\main.o: ..\Drivers\inc\bsp_spi.h

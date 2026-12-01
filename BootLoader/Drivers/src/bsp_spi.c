@@ -1,3 +1,4 @@
+#include <stddef.h>
 #include "stm32f10x_rcc.h"
 #include "stm32f10x_gpio.h"
 #include "bsp_spi.h"
@@ -49,18 +50,18 @@ static void soft_spi_init(void *spi)
     spi_w_sck(0);
 }
 
-static void soft_spi_start(void)
+static void soft_spi_start(void *spi)
 {
     spi_w_ss(0);
 }
 
-static void soft_spi_stop(void)
+static void soft_spi_stop(void *spi)
 {
     spi_w_ss(1);
 }
 
 /** @brief 软件实现SPI模式0单字节(高位先行)数据交换时序 */
-static uint8_t soft_spi_swap_byte(uint8_t byte)
+static uint8_t soft_spi_swap_byte(void *spi, uint8_t byte)
 {
     for (int i = 0; i < 8; i++)
     {

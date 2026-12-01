@@ -1,4 +1,5 @@
 .\objects\w25q64.o: ..\Drivers\src\W25Q64.c
+.\objects\w25q64.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
 .\objects\w25q64.o: ..\CMSIS\DeviceSupport\stm32f10x.h
 .\objects\w25q64.o: ..\CMSIS\CoreSupport\core_cm3.h
 .\objects\w25q64.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
@@ -10,6 +11,6 @@
 .\objects\w25q64.o: ..\SPL\inc\stm32f10x_rcc.h
 .\objects\w25q64.o: ..\SPL\inc\stm32f10x_usart.h
 .\objects\w25q64.o: ..\SPL\inc\misc.h
-.\objects\w25q64.o: ..\Drivers\inc\bsp_spi.h
 .\objects\w25q64.o: ..\Drivers\inc\W25Q64.h
+.\objects\w25q64.o: ..\Drivers\inc\bsp_spi.h
 .\objects\w25q64.o: ..\Drivers\inc\W25Q64_Ins.h
