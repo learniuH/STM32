@@ -13,3 +13,4 @@
 .\objects\main.o: ..\Drivers\inc\bsp_usart.h
 .\objects\main.o: ..\Drivers\inc\W25Q64.h
 .\objects\main.o: ..\Drivers\inc\bsp_spi.h
+.\objects\main.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h

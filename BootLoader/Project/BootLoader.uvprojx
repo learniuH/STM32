@@ -277,7 +277,7 @@
               <OCR_RVCT4>
                 <Type>1</Type>
                 <StartAddress>0x8000000</StartAddress>
-                <Size>0x10000</Size>
+                <Size>0x2000</Size>
               </OCR_RVCT4>
               <OCR_RVCT5>
                 <Type>1</Type>
@@ -430,6 +430,11 @@
               <FilePath>..\SPL\src\stm32f10x_rcc.c</FilePath>
             </File>
             <File>
+              <FileName>stm32f10x_spi.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\SPL\src\stm32f10x_spi.c</FilePath>
+            </File>
+            <File>
               <FileName>stm32f10x_usart.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\SPL\src\stm32f10x_usart.c</FilePath>
@@ -448,6 +453,11 @@
               <FileName>bsp_spi.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\Drivers\src\bsp_spi.c</FilePath>
+            </File>
+            <File>
+              <FileName>soft_spi.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Drivers\src\soft_spi.c</FilePath>
             </File>
             <File>
               <FileName>W25Q64.c</FileName>

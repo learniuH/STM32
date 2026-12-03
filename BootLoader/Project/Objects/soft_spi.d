@@ -1,0 +1,15 @@
+.\objects\soft_spi.o: ..\Drivers\src\soft_spi.c
+.\objects\soft_spi.o: ..\SPL\inc\stm32f10x_rcc.h
+.\objects\soft_spi.o: ..\CMSIS\DeviceSupport\stm32f10x.h
+.\objects\soft_spi.o: ..\CMSIS\CoreSupport\core_cm3.h
+.\objects\soft_spi.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\soft_spi.o: ..\CMSIS\DeviceSupport\system_stm32f10x.h
+.\objects\soft_spi.o: ..\User\stm32f10x_conf.h
+.\objects\soft_spi.o: ..\SPL\inc\stm32f10x_flash.h
+.\objects\soft_spi.o: ..\CMSIS\DeviceSupport\stm32f10x.h
+.\objects\soft_spi.o: ..\SPL\inc\stm32f10x_gpio.h
+.\objects\soft_spi.o: ..\SPL\inc\stm32f10x_rcc.h
+.\objects\soft_spi.o: ..\SPL\inc\stm32f10x_usart.h
+.\objects\soft_spi.o: ..\SPL\inc\misc.h
+.\objects\soft_spi.o: ..\Drivers\inc\bsp_spi.h
+.\objects\soft_spi.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h

@@ -6,6 +6,7 @@ extern uint8_t usart1_rcved_data;
 extern uint8_t usart1_rcved_flag;
 
 extern spi_st soft_spi;
+extern spi_st spi1;
 
 uint8_t buf[W25_PAGE_SIZE*2];
 uint8_t buf_read[W25_SECTOR_SIZE];
@@ -14,8 +15,8 @@ int main()
 {
 	usart1_init();
 
-	W25Q64_init(&soft_spi);
-	// W25Q64_SectorErase(0x000000);
+	W25Q64_init(&spi1);
+	W25Q64_SectorErase(0x000000);
 	for (int i = 0; i < sizeof(buf); i++)
 		buf[i] = i+1;
 	W25Q64_PageProgram(W25_PAGE_SIZE/2, buf, sizeof(buf));

@@ -1,86 +1,81 @@
-#include <stddef.h>
 #include "stm32f10x_rcc.h"
 #include "stm32f10x_gpio.h"
+#include "stm32f10x_spi.h"
 #include "bsp_spi.h"
 
-static void spi_w_ss(uint8_t BitValue)
+static void spi1_w_ss(uint8_t BitValue)
 {
     GPIO_WriteBit(GPIOA, GPIO_Pin_4, (BitValue) ? Bit_SET : Bit_RESET);
 }
 
-static void spi_w_sck(uint8_t BitValue)
-{
-    GPIO_WriteBit(GPIOA, GPIO_Pin_5, (BitValue) ? Bit_SET : Bit_RESET);
-}
-
-static void spi_w_mosi(uint8_t BitValue)
-{
-    GPIO_WriteBit(GPIOA, GPIO_Pin_7, (BitValue) ? Bit_SET : Bit_RESET);
-}
-
-static uint8_t spi_r_miso(void)
-{
-    return GPIO_ReadInputDataBit(GPIOA, GPIO_Pin_6);
-}
-
-/** @brief 软件SPI初始化 */
-static void soft_spi_init(void *spi)
+static void spi1_init(void)
 {
     RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOA, ENABLE);
-    /**
-     * PA4初始化为推挽输出模式，作SPI-SS
-     * PA5初始化为推挽输出模式，作SPI-SCK
-     * PA7初始化为推挽输出模式，作SPI-MOSI
-     * PA6初始化为上拉输入模式，作SPI-MISO
-     */
-    GPIO_InitTypeDef gpio_init_st;
+    RCC_APB2PeriphClockCmd(RCC_APB2Periph_SPI1, ENABLE);
 
-    gpio_init_st.GPIO_Pin = GPIO_Pin_4 | GPIO_Pin_5 | GPIO_Pin_7;
+    /* PA4初始化为通用推挽输出模式，软件模拟SPI-SS */
+    GPIO_InitTypeDef gpio_init_st;
     gpio_init_st.GPIO_Mode = GPIO_Mode_Out_PP;
+    gpio_init_st.GPIO_Pin = GPIO_Pin_4;
+    gpio_init_st.GPIO_Speed = GPIO_Speed_50MHz;
+    GPIO_Init(GPIOA, &gpio_init_st);
+    /**
+     * PA5初始化为复用推挽输出模式，作SPI-SCK
+     * PA7初始化为复用推挽输出模式，作SPI-MOSI
+     */
+    gpio_init_st.GPIO_Mode = GPIO_Mode_AF_PP;
+    gpio_init_st.GPIO_Pin = GPIO_Pin_5 | GPIO_Pin_7;
     gpio_init_st.GPIO_Speed = GPIO_Speed_50MHz;
     GPIO_Init(GPIOA, &gpio_init_st);
 
-    gpio_init_st.GPIO_Pin = GPIO_Pin_6;
+    /* PA6初始化为上拉输入模式，软件模拟SPI-MISO */
     gpio_init_st.GPIO_Mode = GPIO_Mode_IPU;
+    gpio_init_st.GPIO_Pin = GPIO_Pin_6;
     gpio_init_st.GPIO_Speed = GPIO_Speed_50MHz;
     GPIO_Init(GPIOA, &gpio_init_st);
     
-    /* 初始SS为高电平，SCK为低电平 */
-    spi_w_ss(1);
-    spi_w_sck(0);
+    SPI_InitTypeDef spi1_init_st;
+    spi1_init_st.SPI_Direction = SPI_Direction_2Lines_FullDuplex;   /* 双线全双工 */
+    spi1_init_st.SPI_Mode = SPI_Mode_Master;                        /* SPI主机 */
+    spi1_init_st.SPI_DataSize = SPI_DataSize_8b;                    /* 8位数据帧 */
+    spi1_init_st.SPI_CPOL = SPI_CPOL_Low;                           /* 时钟极性默认低电平 */
+    spi1_init_st.SPI_CPHA = SPI_CPHA_1Edge;                         /* 时钟相位第一个边缘采样 */
+    spi1_init_st.SPI_NSS = SPI_NSS_Soft;                            /* 软件NSS */
+    spi1_init_st.SPI_BaudRatePrescaler = SPI_BaudRatePrescaler_2;   /* 波特率预分频系数，72MHz(APB2总线频率)/2=36MHz */
+    spi1_init_st.SPI_FirstBit = SPI_FirstBit_MSB;                   /* 高位先行 */
+    spi1_init_st.SPI_CRCPolynomial = 7;                             /* ... */
+    SPI_Init(SPI1, &spi1_init_st);
+    SPI_Cmd(SPI1, ENABLE);
+    
+    spi1_w_ss(1);
 }
 
-static void soft_spi_start(void *spi)
+static void spi1_start(void)
 {
-    spi_w_ss(0);
+    spi1_w_ss(0);
 }
 
-static void soft_spi_stop(void *spi)
+static void spi1_stop(void)
 {
-    spi_w_ss(1);
+    spi1_w_ss(1);
 }
 
-/** @brief 软件实现SPI模式0单字节(高位先行)数据交换时序 */
-static uint8_t soft_spi_swap_byte(void *spi, uint8_t byte)
+static uint8_t spi1_swap_byte(uint8_t byte)
 {
-    for (int i = 0; i < 8; i++)
-    {
-        /* SS下降沿将数据移出到移位寄存器 */
-        spi_w_mosi(byte & 0x80);
-        byte <<= 1;
-        spi_w_sck(1);
-        /* SCK上升沿读取从机移位寄存器上的数据 */
-        if (spi_r_miso()) byte |= 0x01;
-        spi_w_sck(0);
-        /* SCK下降沿将数据移出到移位寄存器 */
-    }
-    return byte;
+    /* 等待发送寄存器TXE为空 */
+    while (SPI_I2S_GetFlagStatus(SPI1, SPI_I2S_FLAG_TXE) != SET);
+    /* 写入数据至SPI_DR, 之后自动转入数据移位寄存器 */
+    SPI_I2S_SendData(SPI1, byte);
+    /* 等待接收寄存器RXNE非空, 表示收到1字节数据，并且发送时序产生完成 */
+    while (SPI_I2S_GetFlagStatus(SPI1, SPI_I2S_FLAG_RXNE) != SET);
+    /* 读取SPI_DR */
+    return SPI_I2S_ReceiveData(SPI1);
 }
 
-spi_st soft_spi = {
+spi_st spi1 = {
     .spi_periph = NULL,
-    .init = soft_spi_init,
-    .start = soft_spi_start,
-    .stop = soft_spi_stop,
-    .swap_byte = soft_spi_swap_byte,
+    .init = spi1_init,
+    .start = spi1_start,
+    .stop = spi1_stop,
+    .swap_byte = spi1_swap_byte,
 };
