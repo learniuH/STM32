@@ -1,0 +1,106 @@
+Dependencies for Project 'App', Target 'App': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
+F (..\Startup\startup_stm32f10x_md.s)(0x4D783CD2)(--cpu Cortex-M3 -g --apcs=interwork -IF:\Keil5\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include--pd "__UVISION_VERSION SETA 543" --pd "STM32F10X_MD SETA 1"--list .\listings\startup_stm32f10x_md.lst --xref -o .\objects\startup_stm32f10x_md.o --depend .\objects\startup_stm32f10x_md.d)
+F (..\CMSIS\CoreSupport\core_cm3.c)(0x4C0C587E)(--c99 --gnu -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I ..\CMSIS\CoreSupport -I ..\CMSIS\DeviceSupport -I ..\SPL\inc -I ..\User-IF:\Keil5\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\core_cm3.o --omf_browse .\objects\core_cm3.crf --depend .\objects\core_cm3.d)
+I (F:\Keil5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+F (..\CMSIS\DeviceSupport\system_stm32f10x.c)(0x4D783CB0)(--c99 --gnu -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I ..\CMSIS\CoreSupport -I ..\CMSIS\DeviceSupport -I ..\SPL\inc -I ..\User-IF:\Keil5\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\system_stm32f10x.o --omf_browse .\objects\system_stm32f10x.crf --depend .\objects\system_stm32f10x.d)
+I (..\CMSIS\DeviceSupport\stm32f10x.h)(0x4D783CB4)
+I (..\CMSIS\CoreSupport\core_cm3.h)(0x4D523B58)
+I (F:\Keil5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\CMSIS\DeviceSupport\system_stm32f10x.h)(0x4D783CAA)
+I (..\User\stm32f10x_conf.h)(0x6B09CC08)
+I (..\SPL\inc\stm32f10x_flash.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_gpio.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_rcc.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_usart.h)(0x4D783BB4)
+I (..\SPL\inc\misc.h)(0x4D783BB4)
+F (..\SPL\src\misc.c)(0x4D783BB4)(--c99 --gnu -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I ..\CMSIS\CoreSupport -I ..\CMSIS\DeviceSupport -I ..\SPL\inc -I ..\User-IF:\Keil5\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\misc.o --omf_browse .\objects\misc.crf --depend .\objects\misc.d)
+I (..\SPL\inc\misc.h)(0x4D783BB4)
+I (..\CMSIS\DeviceSupport\stm32f10x.h)(0x4D783CB4)
+I (..\CMSIS\CoreSupport\core_cm3.h)(0x4D523B58)
+I (F:\Keil5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\CMSIS\DeviceSupport\system_stm32f10x.h)(0x4D783CAA)
+I (..\User\stm32f10x_conf.h)(0x6B09CC08)
+I (..\SPL\inc\stm32f10x_flash.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_gpio.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_rcc.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_usart.h)(0x4D783BB4)
+F (..\SPL\src\stm32f10x_flash.c)(0x4D783BB4)(--c99 --gnu -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I ..\CMSIS\CoreSupport -I ..\CMSIS\DeviceSupport -I ..\SPL\inc -I ..\User-IF:\Keil5\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\stm32f10x_flash.o --omf_browse .\objects\stm32f10x_flash.crf --depend .\objects\stm32f10x_flash.d)
+I (..\SPL\inc\stm32f10x_flash.h)(0x4D783BB4)
+I (..\CMSIS\DeviceSupport\stm32f10x.h)(0x4D783CB4)
+I (..\CMSIS\CoreSupport\core_cm3.h)(0x4D523B58)
+I (F:\Keil5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\CMSIS\DeviceSupport\system_stm32f10x.h)(0x4D783CAA)
+I (..\User\stm32f10x_conf.h)(0x6B09CC08)
+I (..\SPL\inc\stm32f10x_gpio.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_rcc.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_usart.h)(0x4D783BB4)
+I (..\SPL\inc\misc.h)(0x4D783BB4)
+F (..\SPL\src\stm32f10x_gpio.c)(0x4D79EEC6)(--c99 --gnu -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I ..\CMSIS\CoreSupport -I ..\CMSIS\DeviceSupport -I ..\SPL\inc -I ..\User-IF:\Keil5\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\stm32f10x_gpio.o --omf_browse .\objects\stm32f10x_gpio.crf --depend .\objects\stm32f10x_gpio.d)
+I (..\SPL\inc\stm32f10x_gpio.h)(0x4D783BB4)
+I (..\CMSIS\DeviceSupport\stm32f10x.h)(0x4D783CB4)
+I (..\CMSIS\CoreSupport\core_cm3.h)(0x4D523B58)
+I (F:\Keil5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\CMSIS\DeviceSupport\system_stm32f10x.h)(0x4D783CAA)
+I (..\User\stm32f10x_conf.h)(0x6B09CC08)
+I (..\SPL\inc\stm32f10x_flash.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_rcc.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_usart.h)(0x4D783BB4)
+I (..\SPL\inc\misc.h)(0x4D783BB4)
+F (..\SPL\src\stm32f10x_rcc.c)(0x4D783BB4)(--c99 --gnu -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I ..\CMSIS\CoreSupport -I ..\CMSIS\DeviceSupport -I ..\SPL\inc -I ..\User-IF:\Keil5\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\stm32f10x_rcc.o --omf_browse .\objects\stm32f10x_rcc.crf --depend .\objects\stm32f10x_rcc.d)
+I (..\SPL\inc\stm32f10x_rcc.h)(0x4D783BB4)
+I (..\CMSIS\DeviceSupport\stm32f10x.h)(0x4D783CB4)
+I (..\CMSIS\CoreSupport\core_cm3.h)(0x4D523B58)
+I (F:\Keil5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\CMSIS\DeviceSupport\system_stm32f10x.h)(0x4D783CAA)
+I (..\User\stm32f10x_conf.h)(0x6B09CC08)
+I (..\SPL\inc\stm32f10x_flash.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_gpio.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_usart.h)(0x4D783BB4)
+I (..\SPL\inc\misc.h)(0x4D783BB4)
+F (..\SPL\src\stm32f10x_usart.c)(0x4D783BB4)(--c99 --gnu -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I ..\CMSIS\CoreSupport -I ..\CMSIS\DeviceSupport -I ..\SPL\inc -I ..\User-IF:\Keil5\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\stm32f10x_usart.o --omf_browse .\objects\stm32f10x_usart.crf --depend .\objects\stm32f10x_usart.d)
+I (..\SPL\inc\stm32f10x_usart.h)(0x4D783BB4)
+I (..\CMSIS\DeviceSupport\stm32f10x.h)(0x4D783CB4)
+I (..\CMSIS\CoreSupport\core_cm3.h)(0x4D523B58)
+I (F:\Keil5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\CMSIS\DeviceSupport\system_stm32f10x.h)(0x4D783CAA)
+I (..\User\stm32f10x_conf.h)(0x6B09CC08)
+I (..\SPL\inc\stm32f10x_flash.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_gpio.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_rcc.h)(0x4D783BB4)
+I (..\SPL\inc\misc.h)(0x4D783BB4)
+F (..\User\main.c)(0x6B12C033)(--c99 --gnu -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I ..\CMSIS\CoreSupport -I ..\CMSIS\DeviceSupport -I ..\SPL\inc -I ..\User-IF:\Keil5\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (..\CMSIS\DeviceSupport\stm32f10x.h)(0x4D783CB4)
+I (..\CMSIS\CoreSupport\core_cm3.h)(0x4D523B58)
+I (F:\Keil5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\CMSIS\DeviceSupport\system_stm32f10x.h)(0x4D783CAA)
+I (..\User\stm32f10x_conf.h)(0x6B09CC08)
+I (..\SPL\inc\stm32f10x_flash.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_gpio.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_rcc.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_usart.h)(0x4D783BB4)
+I (..\SPL\inc\misc.h)(0x4D783BB4)
+I (..\User\Delay.h)(0x6130920D)
+F (..\User\stm32f10x_it.c)(0x4D99A59E)(--c99 --gnu -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I ..\CMSIS\CoreSupport -I ..\CMSIS\DeviceSupport -I ..\SPL\inc -I ..\User-IF:\Keil5\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\stm32f10x_it.o --omf_browse .\objects\stm32f10x_it.crf --depend .\objects\stm32f10x_it.d)
+I (..\User\stm32f10x_it.h)(0x4D99A59E)
+I (..\CMSIS\DeviceSupport\stm32f10x.h)(0x4D783CB4)
+I (..\CMSIS\CoreSupport\core_cm3.h)(0x4D523B58)
+I (F:\Keil5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\CMSIS\DeviceSupport\system_stm32f10x.h)(0x4D783CAA)
+I (..\User\stm32f10x_conf.h)(0x6B09CC08)
+I (..\SPL\inc\stm32f10x_flash.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_gpio.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_rcc.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_usart.h)(0x4D783BB4)
+I (..\SPL\inc\misc.h)(0x4D783BB4)
+F (..\User\Delay.c)(0x6130920E)(--c99 --gnu -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I ..\CMSIS\CoreSupport -I ..\CMSIS\DeviceSupport -I ..\SPL\inc -I ..\User-IF:\Keil5\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\delay.o --omf_browse .\objects\delay.crf --depend .\objects\delay.d)
+I (..\CMSIS\DeviceSupport\stm32f10x.h)(0x4D783CB4)
+I (..\CMSIS\CoreSupport\core_cm3.h)(0x4D523B58)
+I (F:\Keil5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\CMSIS\DeviceSupport\system_stm32f10x.h)(0x4D783CAA)
+I (..\User\stm32f10x_conf.h)(0x6B09CC08)
+I (..\SPL\inc\stm32f10x_flash.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_gpio.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_rcc.h)(0x4D783BB4)
+I (..\SPL\inc\stm32f10x_usart.h)(0x4D783BB4)
+I (..\SPL\inc\misc.h)(0x4D783BB4)

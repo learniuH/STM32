@@ -1,0 +1,12 @@
+.\objects\delay.o: ..\User\Delay.c
+.\objects\delay.o: ..\CMSIS\DeviceSupport\stm32f10x.h
+.\objects\delay.o: ..\CMSIS\CoreSupport\core_cm3.h
+.\objects\delay.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\delay.o: ..\CMSIS\DeviceSupport\system_stm32f10x.h
+.\objects\delay.o: ..\User\stm32f10x_conf.h
+.\objects\delay.o: ..\SPL\inc\stm32f10x_flash.h
+.\objects\delay.o: ..\CMSIS\DeviceSupport\stm32f10x.h
+.\objects\delay.o: ..\SPL\inc\stm32f10x_gpio.h
+.\objects\delay.o: ..\SPL\inc\stm32f10x_rcc.h
+.\objects\delay.o: ..\SPL\inc\stm32f10x_usart.h
+.\objects\delay.o: ..\SPL\inc\misc.h
