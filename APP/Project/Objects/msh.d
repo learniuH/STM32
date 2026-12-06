@@ -1,0 +1,12 @@
+.\objects\msh.o: ..\rt-thread\components\finsh\msh.c
+.\objects\msh.o: ..\rt-thread\include\rtthread.h
+.\objects\msh.o: ..\rt-thread\bsp\rtconfig.h
+.\objects\msh.o: ..\rt-thread\include\rtdebug.h
+.\objects\msh.o: ..\rt-thread\include\rtdef.h
+.\objects\msh.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\msh.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\msh.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\objects\msh.o: ..\rt-thread\include\rtservice.h
+.\objects\msh.o: ..\rt-thread\include\rtm.h
+.\objects\msh.o: ..\rt-thread\include\rtthread.h
+.\objects\msh.o: F:\Keil5\ARM\ARMCC\Bin\..\include\string.h

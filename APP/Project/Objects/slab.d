@@ -1,0 +1,12 @@
+.\objects\slab.o: ..\rt-thread\src\slab.c
+.\objects\slab.o: ..\rt-thread\include\rthw.h
+.\objects\slab.o: ..\rt-thread\include\rtthread.h
+.\objects\slab.o: ..\rt-thread\bsp\rtconfig.h
+.\objects\slab.o: ..\rt-thread\include\rtdebug.h
+.\objects\slab.o: ..\rt-thread\include\rtdef.h
+.\objects\slab.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\slab.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\slab.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\objects\slab.o: ..\rt-thread\include\rtservice.h
+.\objects\slab.o: ..\rt-thread\include\rtm.h
+.\objects\slab.o: ..\rt-thread\include\rtthread.h

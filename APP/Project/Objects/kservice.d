@@ -1,0 +1,12 @@
+.\objects\kservice.o: ..\rt-thread\src\kservice.c
+.\objects\kservice.o: ..\rt-thread\include\rtthread.h
+.\objects\kservice.o: ..\rt-thread\bsp\rtconfig.h
+.\objects\kservice.o: ..\rt-thread\include\rtdebug.h
+.\objects\kservice.o: ..\rt-thread\include\rtdef.h
+.\objects\kservice.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\kservice.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\kservice.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\objects\kservice.o: ..\rt-thread\include\rtservice.h
+.\objects\kservice.o: ..\rt-thread\include\rtm.h
+.\objects\kservice.o: ..\rt-thread\include\rtthread.h
+.\objects\kservice.o: ..\rt-thread\include\rthw.h

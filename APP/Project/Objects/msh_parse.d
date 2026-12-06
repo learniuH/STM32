@@ -1,0 +1,12 @@
+.\objects\msh_parse.o: ..\rt-thread\components\finsh\msh_parse.c
+.\objects\msh_parse.o: ..\rt-thread\include\rtthread.h
+.\objects\msh_parse.o: ..\rt-thread\bsp\rtconfig.h
+.\objects\msh_parse.o: ..\rt-thread\include\rtdebug.h
+.\objects\msh_parse.o: ..\rt-thread\include\rtdef.h
+.\objects\msh_parse.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\msh_parse.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\msh_parse.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\objects\msh_parse.o: ..\rt-thread\include\rtservice.h
+.\objects\msh_parse.o: ..\rt-thread\include\rtm.h
+.\objects\msh_parse.o: ..\rt-thread\include\rtthread.h
+.\objects\msh_parse.o: F:\Keil5\ARM\ARMCC\Bin\..\include\ctype.h

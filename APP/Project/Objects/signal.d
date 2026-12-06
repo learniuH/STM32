@@ -1,0 +1,13 @@
+.\objects\signal.o: ..\rt-thread\src\signal.c
+.\objects\signal.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\signal.o: F:\Keil5\ARM\ARMCC\Bin\..\include\string.h
+.\objects\signal.o: ..\rt-thread\include\rthw.h
+.\objects\signal.o: ..\rt-thread\include\rtthread.h
+.\objects\signal.o: ..\rt-thread\bsp\rtconfig.h
+.\objects\signal.o: ..\rt-thread\include\rtdebug.h
+.\objects\signal.o: ..\rt-thread\include\rtdef.h
+.\objects\signal.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\signal.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\objects\signal.o: ..\rt-thread\include\rtservice.h
+.\objects\signal.o: ..\rt-thread\include\rtm.h
+.\objects\signal.o: ..\rt-thread\include\rtthread.h

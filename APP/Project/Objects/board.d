@@ -1,0 +1,12 @@
+.\objects\board.o: ..\rt-thread\bsp\board.c
+.\objects\board.o: ..\rt-thread\include\rthw.h
+.\objects\board.o: ..\rt-thread\include\rtthread.h
+.\objects\board.o: ..\rt-thread\bsp\rtconfig.h
+.\objects\board.o: ..\rt-thread\include\rtdebug.h
+.\objects\board.o: ..\rt-thread\include\rtdef.h
+.\objects\board.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\board.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\board.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\objects\board.o: ..\rt-thread\include\rtservice.h
+.\objects\board.o: ..\rt-thread\include\rtm.h
+.\objects\board.o: ..\rt-thread\include\rtthread.h

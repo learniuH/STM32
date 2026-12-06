@@ -1,0 +1,12 @@
+.\objects\cpu.o: ..\rt-thread\src\cpu.c
+.\objects\cpu.o: ..\rt-thread\include\rthw.h
+.\objects\cpu.o: ..\rt-thread\include\rtthread.h
+.\objects\cpu.o: ..\rt-thread\bsp\rtconfig.h
+.\objects\cpu.o: ..\rt-thread\include\rtdebug.h
+.\objects\cpu.o: ..\rt-thread\include\rtdef.h
+.\objects\cpu.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\cpu.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\cpu.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\objects\cpu.o: ..\rt-thread\include\rtservice.h
+.\objects\cpu.o: ..\rt-thread\include\rtm.h
+.\objects\cpu.o: ..\rt-thread\include\rtthread.h

@@ -1,4 +1,5 @@
 #include "stm32f10x.h"
+#include "misc.h"
 #include "stm32f10x_rcc.h"
 #include "stm32f10x_gpio.h"
 
@@ -6,6 +7,9 @@
 
 int main()
 {
+	/* 设置中断向量表地址 */	
+	NVIC_SetVectorTable(NVIC_VectTab_FLASH, 0x2000);
+	
 	RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOA, ENABLE);
 	GPIO_InitTypeDef gpio_init_st;
 	gpio_init_st.GPIO_Mode = GPIO_Mode_Out_PP;
