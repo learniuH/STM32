@@ -1,1 +1,1 @@
-.\objects\context_rvds.o: ..\rt-thread\libcpu\context_rvds.S
+.\objects\context_rvds.o: ..\RT-Thread\libcpu\arm\cortex-m3\context_rvds.S

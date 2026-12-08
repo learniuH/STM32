@@ -10,7 +10,7 @@
       <TargetName>App</TargetName>
       <ToolsetNumber>0x4</ToolsetNumber>
       <ToolsetName>ARM-ADS</ToolsetName>
-      <pCCUsed>5060960::V5.06 update 7 (build 960)::.\ARMCC</pCCUsed>
+      <pCCUsed>5060960::V5.06 update 7 (build 960)::.\ARM_Compiler_5.06u7</pCCUsed>
       <uAC6>0</uAC6>
       <TargetOption>
         <TargetCommonOption>
@@ -338,9 +338,9 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>USE_STDPERIPH_DRIVER,RT_USING_LIBC</Define>
+              <Define>USE_STDPERIPH_DRIVER</Define>
               <Undefine></Undefine>
-              <IncludePath>..\CMSIS\CoreSupport;..\CMSIS\DeviceSupport;..\SPL\inc;..\User;..\rt-thread\bsp;..\rt-thread\components\finsh;..\rt-thread\include</IncludePath>
+              <IncludePath>..\CMSIS\CoreSupport;..\CMSIS\DeviceSupport;..\SPL\inc;..\RT-Thread\libcpu\arm\cortex-m3;..\RT-Thread\include;..\RT-Thread;..\BOARD;..\User</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -437,147 +437,117 @@
           </Files>
         </Group>
         <Group>
-          <GroupName>RT-Thread/bsp</GroupName>
-          <Files>
-            <File>
-              <FileName>board.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\rt-thread\bsp\board.c</FilePath>
-            </File>
-          </Files>
-        </Group>
-        <Group>
-          <GroupName>RT-Thread/components</GroupName>
-          <Files>
-            <File>
-              <FileName>cmd.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\rt-thread\components\finsh\cmd.c</FilePath>
-            </File>
-            <File>
-              <FileName>msh.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\rt-thread\components\finsh\msh.c</FilePath>
-            </File>
-            <File>
-              <FileName>msh_file.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\rt-thread\components\finsh\msh_file.c</FilePath>
-            </File>
-            <File>
-              <FileName>msh_parse.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\rt-thread\components\finsh\msh_parse.c</FilePath>
-            </File>
-            <File>
-              <FileName>shell.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\rt-thread\components\finsh\shell.c</FilePath>
-            </File>
-          </Files>
-        </Group>
-        <Group>
-          <GroupName>RT-Thread/libcpu</GroupName>
+          <GroupName>CORTEX-M3</GroupName>
           <Files>
             <File>
               <FileName>context_rvds.S</FileName>
               <FileType>2</FileType>
-              <FilePath>..\rt-thread\libcpu\context_rvds.S</FilePath>
+              <FilePath>..\RT-Thread\libcpu\arm\cortex-m3\context_rvds.S</FilePath>
             </File>
             <File>
               <FileName>cpuport.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\rt-thread\libcpu\cpuport.c</FilePath>
+              <FilePath>..\RT-Thread\libcpu\arm\cortex-m3\cpuport.c</FilePath>
             </File>
           </Files>
         </Group>
         <Group>
-          <GroupName>RT-Thread/src</GroupName>
+          <GroupName>KERNEL</GroupName>
           <Files>
             <File>
               <FileName>clock.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\rt-thread\src\clock.c</FilePath>
+              <FilePath>..\RT-Thread\src\clock.c</FilePath>
             </File>
             <File>
               <FileName>components.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\rt-thread\src\components.c</FilePath>
+              <FilePath>..\RT-Thread\src\components.c</FilePath>
             </File>
             <File>
               <FileName>cpu.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\rt-thread\src\cpu.c</FilePath>
+              <FilePath>..\RT-Thread\src\cpu.c</FilePath>
             </File>
             <File>
               <FileName>device.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\rt-thread\src\device.c</FilePath>
+              <FilePath>..\RT-Thread\src\device.c</FilePath>
             </File>
             <File>
               <FileName>idle.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\rt-thread\src\idle.c</FilePath>
+              <FilePath>..\RT-Thread\src\idle.c</FilePath>
             </File>
             <File>
               <FileName>ipc.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\rt-thread\src\ipc.c</FilePath>
+              <FilePath>..\RT-Thread\src\ipc.c</FilePath>
             </File>
             <File>
               <FileName>irq.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\rt-thread\src\irq.c</FilePath>
+              <FilePath>..\RT-Thread\src\irq.c</FilePath>
             </File>
             <File>
               <FileName>kservice.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\rt-thread\src\kservice.c</FilePath>
+              <FilePath>..\RT-Thread\src\kservice.c</FilePath>
             </File>
             <File>
               <FileName>mem.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\rt-thread\src\mem.c</FilePath>
+              <FilePath>..\RT-Thread\src\mem.c</FilePath>
             </File>
             <File>
               <FileName>memheap.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\rt-thread\src\memheap.c</FilePath>
+              <FilePath>..\RT-Thread\src\memheap.c</FilePath>
             </File>
             <File>
               <FileName>mempool.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\rt-thread\src\mempool.c</FilePath>
+              <FilePath>..\RT-Thread\src\mempool.c</FilePath>
             </File>
             <File>
               <FileName>object.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\rt-thread\src\object.c</FilePath>
+              <FilePath>..\RT-Thread\src\object.c</FilePath>
             </File>
             <File>
               <FileName>scheduler.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\rt-thread\src\scheduler.c</FilePath>
+              <FilePath>..\RT-Thread\src\scheduler.c</FilePath>
             </File>
             <File>
               <FileName>signal.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\rt-thread\src\signal.c</FilePath>
+              <FilePath>..\RT-Thread\src\signal.c</FilePath>
             </File>
             <File>
               <FileName>slab.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\rt-thread\src\slab.c</FilePath>
+              <FilePath>..\RT-Thread\src\slab.c</FilePath>
             </File>
             <File>
               <FileName>thread.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\rt-thread\src\thread.c</FilePath>
+              <FilePath>..\RT-Thread\src\thread.c</FilePath>
             </File>
             <File>
               <FileName>timer.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\rt-thread\src\timer.c</FilePath>
+              <FilePath>..\RT-Thread\src\timer.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>BOARD</GroupName>
+          <Files>
+            <File>
+              <FileName>board.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\BOARD\board.c</FilePath>
             </File>
           </Files>
         </Group>
