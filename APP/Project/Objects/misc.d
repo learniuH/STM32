@@ -2,7 +2,7 @@
 .\objects\misc.o: ..\SPL\inc\misc.h
 .\objects\misc.o: ..\CMSIS\DeviceSupport\stm32f10x.h
 .\objects\misc.o: ..\CMSIS\CoreSupport\core_cm3.h
-.\objects\misc.o: C:\Users\kingkong\AppData\Local\Keil_v5\ARM\ARM_Compiler_5.06u7\Bin\..\include\stdint.h
+.\objects\misc.o: F:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
 .\objects\misc.o: ..\CMSIS\DeviceSupport\system_stm32f10x.h
 .\objects\misc.o: ..\User\stm32f10x_conf.h
 .\objects\misc.o: ..\SPL\inc\stm32f10x_flash.h

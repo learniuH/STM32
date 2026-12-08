@@ -40,6 +40,9 @@ void rt_hw_console_output(const char *str);
 
 void rt_hw_board_init(void)
 {
+	/* 设置中断向量表地址 */	
+	NVIC_SetVectorTable(NVIC_VectTab_FLASH, 0x2000);
+
     SysTick_Config(SystemCoreClock / RT_TICK_PER_SECOND);
 
 	RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOA, ENABLE);

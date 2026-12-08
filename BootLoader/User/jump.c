@@ -10,8 +10,9 @@ pFunction Jump_To_Application;
 
 void app_jump(void)
 {
-    JumpAddress = *(__IO uint32_t *)(APPLICATIONADDRESS + 4);   /* APP ResetHandlerµÿ÷∑ */
+    JumpAddress = *(__IO uint32_t *)(APPLICATIONADDRESS + 4);   /* APP ResetHandlerÂú∞ÂùÄ */
     Jump_To_Application = (pFunction)JumpAddress;
-    __set_MSP(*(__IO uint32_t *)APPLICATIONADDRESS);            /* APP MSPµÿ÷∑ */
+    __set_MSP(*(__IO uint32_t *)APPLICATIONADDRESS);            /* APP MSPÂú∞ÂùÄ */
     Jump_To_Application();
+
 }
